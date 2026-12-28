@@ -13,7 +13,7 @@ Most of my production code is private, live demos and walkthroughs available on 
 | **Examenza AI** | AI exam preparation platform | 🔒 Private |
 | **Weavora AI** | AI product platform | 🔒 Private |
 | **Movora AI** | AI video generation platform | 🔒 Private |
-| **Smart Farm** | Smart agriculture dashboard with cameras and farm actions | 🔒 Private |
+| **AI Smart Farm** | Smart agriculture dashboard with cameras and farm actions | 🔒 Private |
 | **Molora AI** | AI platform | 🌐 Public |
 | **Toonova AI** | Fully autonomous AI system | 🔒 Private |
 | **Mr Exam Mentor** | Client project: exam, books and live class platform, live at mrexammentormainul.com | 🌐 Live |
